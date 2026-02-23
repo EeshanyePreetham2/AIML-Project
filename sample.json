@@ -1,0 +1,129 @@
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hi Gen AI",
+        "Hello assistant"
+      ],
+      "responses": [
+        "Hello! 👋 How can I help you with placements today?",
+        "Hi there! Ask me anything about resumes or placements.",
+        "Hey! I’m your placement assistant 😊"
+      ]
+    },
+
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name?",
+        "Who are you?",
+        "What should I call you?"
+      ],
+      "responses": [
+        "I’m Gen AI 🤖, your placement assistant.",
+        "You can call me Gen AI. I help students with placement queries."
+      ]
+    },
+
+    {
+      "tag": "resume_upload",
+      "patterns": [
+        "How do I upload my resume?",
+        "Where can I upload resume?",
+        "Resume upload help",
+        "I want to submit my resume"
+      ],
+      "responses": [
+        "Go to the Upload Resume section after logging in and upload a PDF file.",
+        "You can upload your resume from your student dashboard. Only PDF files are allowed."
+      ]
+    },
+
+    {
+      "tag": "resume_tips",
+      "patterns": [
+        "How to write a good resume?",
+        "Resume tips",
+        "Help me improve my resume"
+      ],
+      "responses": [
+        "Keep your resume to 1–2 pages and highlight projects and internships.",
+        "Use bullet points, action verbs, and mention relevant skills."
+      ]
+    },
+
+    {
+      "tag": "interview_preparation",
+      "patterns": [
+        "How to prepare for interview?",
+        "Interview tips",
+        "Help me with interview preparation"
+      ],
+      "responses": [
+        "Prepare HR questions, revise core subjects, and practice mock interviews.",
+        "Research the company and be confident during interviews."
+      ]
+    },
+
+    {
+      "tag": "placement_process",
+      "patterns": [
+        "What is placement process?",
+        "How placements work?",
+        "Explain placement procedure"
+      ],
+      "responses": [
+        "Placements usually include aptitude test, technical interview, and HR round.",
+        "You must upload your resume and apply through the placement portal."
+      ]
+    },
+
+    {
+      "tag": "company_process",
+      "patterns": [
+        "TCS interview process",
+        "Infosys interview process",
+        "Wipro hiring process"
+      ],
+      "responses": [
+        "Most companies conduct an online test followed by technical and HR interviews.",
+        "Focus on aptitude, basic coding, and communication skills."
+      ]
+    },
+
+    {
+      "tag": "mock_interview",
+      "patterns": [
+        "Mock interview",
+        "Schedule mock interview",
+        "Practice interview"
+      ],
+      "responses": [
+        "Mock interviews are scheduled weekly via the placement portal.",
+        "You can practice interviews using the mock interview option in your dashboard."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "Thanks",
+        "Thank you",
+        "See you later"
+      ],
+      "responses": [
+        "All the best for your placements! 🚀",
+        "Good luck! Reach out anytime if you need help.",
+        "Bye! Hope you crack your dream job 💼"
+      ]
+    }
+  ]
+}
